@@ -1,0 +1,147 @@
+{
+  "html_tags": {
+    "documents": 4,
+    "occurrences": 4,
+    "examples": [
+      {
+        "train_row": 1483,
+        "fragment": "<fone no>"
+      },
+      {
+        "train_row": 2644,
+        "fragment": "<Forwarded from 448712404000>"
+      },
+      {
+        "train_row": 3595,
+        "fragment": "<Forwarded from 21870000>"
+      }
+    ]
+  },
+  "url": {
+    "documents": 78,
+    "occurrences": 78,
+    "examples": [
+      {
+        "train_row": 94,
+        "fragment": "www.txt43.com"
+      },
+      {
+        "train_row": 105,
+        "fragment": "www.win-82050.co.uk"
+      },
+      {
+        "train_row": 146,
+        "fragment": "http://www.bubbletext.com"
+      }
+    ]
+  },
+  "email": {
+    "documents": 7,
+    "occurrences": 7,
+    "examples": [
+      {
+        "train_row": 1107,
+        "fragment": "customersqueries@netvision.uk.com"
+      },
+      {
+        "train_row": 1327,
+        "fragment": "tddnewsletter@emc1.co.uk"
+      },
+      {
+        "train_row": 1998,
+        "fragment": "yijue@hotmail.com"
+      }
+    ]
+  },
+  "phone": {
+    "documents": 278,
+    "occurrences": 303,
+    "examples": [
+      {
+        "train_row": 50,
+        "fragment": "89693. 08715500022"
+      },
+      {
+        "train_row": 60,
+        "fragment": "09066364589"
+      },
+      {
+        "train_row": 65,
+        "fragment": "09058091854"
+      }
+    ]
+  },
+  "money": {
+    "documents": 203,
+    "occurrences": 253,
+    "examples": [
+      {
+        "train_row": 36,
+        "fragment": "£1.50"
+      },
+      {
+        "train_row": 60,
+        "fragment": "£1500"
+      },
+      {
+        "train_row": 79,
+        "fragment": "£1000"
+      }
+    ]
+  },
+  "mention": {
+    "documents": 2,
+    "occurrences": 3,
+    "examples": [
+      {
+        "train_row": 155,
+        "fragment": "@Shesil"
+      },
+      {
+        "train_row": 3940,
+        "fragment": "@Warner"
+      }
+    ]
+  },
+  "emoji": {
+    "documents": 0,
+    "occurrences": 0,
+    "examples": []
+  },
+  "text_emoticon": {
+    "documents": 272,
+    "occurrences": 327,
+    "examples": [
+      {
+        "train_row": 20,
+        "fragment": ":)"
+      },
+      {
+        "train_row": 30,
+        "fragment": ":-|"
+      },
+      {
+        "train_row": 34,
+        "fragment": ":)"
+      }
+    ]
+  },
+  "number": {
+    "documents": 933,
+    "occurrences": 2053,
+    "examples": [
+      {
+        "train_row": 4,
+        "fragment": "4"
+      },
+      {
+        "train_row": 13,
+        "fragment": "930"
+      },
+      {
+        "train_row": 23,
+        "fragment": "1"
+      }
+    ]
+  }
+}

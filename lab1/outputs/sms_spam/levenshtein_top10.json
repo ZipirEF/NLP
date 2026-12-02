@@ -1,0 +1,92 @@
+[
+  {
+    "word_1": "been",
+    "frequency_1": 96,
+    "word_2": "beeen",
+    "frequency_2": 1,
+    "levenshtein": 1,
+    "category": "возможная опечатка (повтор буквы)",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  },
+  {
+    "word_1": "really",
+    "frequency_1": 68,
+    "word_2": "realy",
+    "frequency_2": 6,
+    "levenshtein": 1,
+    "category": "возможная опечатка (повтор буквы)",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  },
+  {
+    "word_1": "reply",
+    "frequency_1": 111,
+    "word_2": "rply",
+    "frequency_2": 7,
+    "levenshtein": 1,
+    "category": "возможная опечатка (пропуск/замена)",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  },
+  {
+    "word_1": "think",
+    "frequency_1": 108,
+    "word_2": "thnk",
+    "frequency_2": 5,
+    "levenshtein": 1,
+    "category": "возможная опечатка (пропуск/замена)",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  },
+  {
+    "word_1": "going",
+    "frequency_1": 139,
+    "word_2": "goin",
+    "frequency_2": 19,
+    "levenshtein": 1,
+    "category": "разговорное сокращение",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  },
+  {
+    "word_1": "your",
+    "frequency_1": 491,
+    "word_2": "youre",
+    "frequency_2": 2,
+    "levenshtein": 1,
+    "category": "возможная опечатка (вставка/пропуск)",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  },
+  {
+    "word_1": "know",
+    "frequency_1": 195,
+    "word_2": "knows",
+    "frequency_2": 6,
+    "levenshtein": 1,
+    "category": "разные словоформы (-s/-es)",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  },
+  {
+    "word_1": "like",
+    "frequency_1": 187,
+    "word_2": "likes",
+    "frequency_2": 3,
+    "levenshtein": 1,
+    "category": "разные словоформы (-s/-es)",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  },
+  {
+    "word_1": "want",
+    "frequency_1": 155,
+    "word_2": "wanted",
+    "frequency_2": 22,
+    "levenshtein": 2,
+    "category": "разные словоформы (-ed)",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  },
+  {
+    "word_1": "text",
+    "frequency_1": 145,
+    "word_2": "texted",
+    "frequency_2": 4,
+    "levenshtein": 2,
+    "category": "разные словоформы (-ed)",
+    "note": "Автоматический кандидат: классификация эвристическая"
+  }
+]

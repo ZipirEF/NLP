@@ -1,0 +1,720 @@
+{
+  "dataset": "C:\\Users\\nikni\\PycharmProjects\\nlp1\\data\\SMSSpamCollection",
+  "total_documents": 5171,
+  "removed_duplicates": 403,
+  "train_documents": 4136,
+  "test_documents": 1035,
+  "seed": 42,
+  "train_eda": {
+    "documents": 4136,
+    "class_distribution": {
+      "ham": 3614,
+      "spam": 522
+    },
+    "mean_words": 15.6965667311412,
+    "median_words": 12.0,
+    "mean_chars": 79.39434235976789,
+    "median_chars": 61.0,
+    "top30_stopwords": [
+      {
+        "word": "i",
+        "frequency": 1830
+      },
+      {
+        "word": "to",
+        "frequency": 1653
+      },
+      {
+        "word": "you",
+        "frequency": 1653
+      },
+      {
+        "word": "the",
+        "frequency": 1023
+      },
+      {
+        "word": "a",
+        "frequency": 1011
+      },
+      {
+        "word": "and",
+        "frequency": 771
+      },
+      {
+        "word": "in",
+        "frequency": 658
+      },
+      {
+        "word": "is",
+        "frequency": 646
+      },
+      {
+        "word": "me",
+        "frequency": 611
+      },
+      {
+        "word": "my",
+        "frequency": 558
+      },
+      {
+        "word": "for",
+        "frequency": 556
+      },
+      {
+        "word": "it",
+        "frequency": 502
+      },
+      {
+        "word": "your",
+        "frequency": 491
+      },
+      {
+        "word": "of",
+        "frequency": 460
+      },
+      {
+        "word": "have",
+        "frequency": 438
+      },
+      {
+        "word": "that",
+        "frequency": 410
+      },
+      {
+        "word": "call",
+        "frequency": 389
+      },
+      {
+        "word": "on",
+        "frequency": 378
+      },
+      {
+        "word": "are",
+        "frequency": 373
+      },
+      {
+        "word": "now",
+        "frequency": 362
+      },
+      {
+        "word": "so",
+        "frequency": 349
+      },
+      {
+        "word": "but",
+        "frequency": 344
+      },
+      {
+        "word": "not",
+        "frequency": 338
+      },
+      {
+        "word": "at",
+        "frequency": 310
+      },
+      {
+        "word": "can",
+        "frequency": 310
+      },
+      {
+        "word": "or",
+        "frequency": 309
+      },
+      {
+        "word": "get",
+        "frequency": 302
+      },
+      {
+        "word": "do",
+        "frequency": 302
+      },
+      {
+        "word": "will",
+        "frequency": 294
+      },
+      {
+        "word": "be",
+        "frequency": 293
+      }
+    ]
+  },
+  "noise": {
+    "html_tags": {
+      "documents": 4,
+      "occurrences": 4,
+      "examples": [
+        {
+          "train_row": 1483,
+          "fragment": "<fone no>"
+        },
+        {
+          "train_row": 2644,
+          "fragment": "<Forwarded from 448712404000>"
+        },
+        {
+          "train_row": 3595,
+          "fragment": "<Forwarded from 21870000>"
+        }
+      ]
+    },
+    "url": {
+      "documents": 78,
+      "occurrences": 78,
+      "examples": [
+        {
+          "train_row": 94,
+          "fragment": "www.txt43.com"
+        },
+        {
+          "train_row": 105,
+          "fragment": "www.win-82050.co.uk"
+        },
+        {
+          "train_row": 146,
+          "fragment": "http://www.bubbletext.com"
+        }
+      ]
+    },
+    "email": {
+      "documents": 7,
+      "occurrences": 7,
+      "examples": [
+        {
+          "train_row": 1107,
+          "fragment": "customersqueries@netvision.uk.com"
+        },
+        {
+          "train_row": 1327,
+          "fragment": "tddnewsletter@emc1.co.uk"
+        },
+        {
+          "train_row": 1998,
+          "fragment": "yijue@hotmail.com"
+        }
+      ]
+    },
+    "phone": {
+      "documents": 278,
+      "occurrences": 303,
+      "examples": [
+        {
+          "train_row": 50,
+          "fragment": "89693. 08715500022"
+        },
+        {
+          "train_row": 60,
+          "fragment": "09066364589"
+        },
+        {
+          "train_row": 65,
+          "fragment": "09058091854"
+        }
+      ]
+    },
+    "money": {
+      "documents": 203,
+      "occurrences": 253,
+      "examples": [
+        {
+          "train_row": 36,
+          "fragment": "£1.50"
+        },
+        {
+          "train_row": 60,
+          "fragment": "£1500"
+        },
+        {
+          "train_row": 79,
+          "fragment": "£1000"
+        }
+      ]
+    },
+    "mention": {
+      "documents": 2,
+      "occurrences": 3,
+      "examples": [
+        {
+          "train_row": 155,
+          "fragment": "@Shesil"
+        },
+        {
+          "train_row": 3940,
+          "fragment": "@Warner"
+        }
+      ]
+    },
+    "emoji": {
+      "documents": 0,
+      "occurrences": 0,
+      "examples": []
+    },
+    "text_emoticon": {
+      "documents": 272,
+      "occurrences": 327,
+      "examples": [
+        {
+          "train_row": 20,
+          "fragment": ":)"
+        },
+        {
+          "train_row": 30,
+          "fragment": ":-|"
+        },
+        {
+          "train_row": 34,
+          "fragment": ":)"
+        }
+      ]
+    },
+    "number": {
+      "documents": 933,
+      "occurrences": 2053,
+      "examples": [
+        {
+          "train_row": 4,
+          "fragment": "4"
+        },
+        {
+          "train_row": 13,
+          "fragment": "930"
+        },
+        {
+          "train_row": 23,
+          "fragment": "1"
+        }
+      ]
+    }
+  },
+  "normalization": {
+    "raw_vocabulary": 7127,
+    "stem_vocabulary": 5897,
+    "lemma_vocabulary": 6268,
+    "stem_reduction_pct": 17.26,
+    "lemma_reduction_pct": 12.05,
+    "examples": [
+      {
+        "word": "is",
+        "stem": "is",
+        "lemma": "be"
+      },
+      {
+        "word": "going",
+        "stem": "go",
+        "lemma": "go"
+      },
+      {
+        "word": "smoothly",
+        "stem": "smooth",
+        "lemma": "smoothly"
+      },
+      {
+        "word": "really",
+        "stem": "realli",
+        "lemma": "really"
+      },
+      {
+        "word": "hoped",
+        "stem": "hope",
+        "lemma": "hop"
+      },
+      {
+        "word": "bills",
+        "stem": "bill",
+        "lemma": "bill"
+      },
+      {
+        "word": "settle",
+        "stem": "settl",
+        "lemma": "settle"
+      },
+      {
+        "word": "am",
+        "stem": "am",
+        "lemma": "be"
+      },
+      {
+        "word": "is",
+        "stem": "is",
+        "lemma": "be"
+      },
+      {
+        "word": "challenging",
+        "stem": "challeng",
+        "lemma": "challenging"
+      },
+      {
+        "word": "having",
+        "stem": "have",
+        "lemma": "have"
+      },
+      {
+        "word": "already",
+        "stem": "alreadi",
+        "lemma": "already"
+      },
+      {
+        "word": "probs",
+        "stem": "prob",
+        "lemma": "probs"
+      },
+      {
+        "word": "is",
+        "stem": "is",
+        "lemma": "be"
+      },
+      {
+        "word": "obviously",
+        "stem": "obvious",
+        "lemma": "obviously"
+      },
+      {
+        "word": "catching",
+        "stem": "catch",
+        "lemma": "catch"
+      },
+      {
+        "word": "happy",
+        "stem": "happi",
+        "lemma": "happy"
+      },
+      {
+        "word": "as",
+        "stem": "as",
+        "lemma": "a"
+      },
+      {
+        "word": "whatever",
+        "stem": "whatev",
+        "lemma": "whatever"
+      },
+      {
+        "word": "saying",
+        "stem": "say",
+        "lemma": "saying"
+      },
+      {
+        "word": "is",
+        "stem": "is",
+        "lemma": "be"
+      },
+      {
+        "word": "bathe",
+        "stem": "bath",
+        "lemma": "bathe"
+      },
+      {
+        "word": "got",
+        "stem": "got",
+        "lemma": "get"
+      },
+      {
+        "word": "got",
+        "stem": "got",
+        "lemma": "get"
+      },
+      {
+        "word": "tongued",
+        "stem": "tongu",
+        "lemma": "tongue"
+      }
+    ],
+    "method": "SnowballStemmer(english) vs WordNetLemmatizer + nltk.pos_tag"
+  },
+  "typos": [
+    {
+      "word_1": "been",
+      "frequency_1": 96,
+      "word_2": "beeen",
+      "frequency_2": 1,
+      "levenshtein": 1,
+      "category": "возможная опечатка (повтор буквы)",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    },
+    {
+      "word_1": "really",
+      "frequency_1": 68,
+      "word_2": "realy",
+      "frequency_2": 6,
+      "levenshtein": 1,
+      "category": "возможная опечатка (повтор буквы)",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    },
+    {
+      "word_1": "reply",
+      "frequency_1": 111,
+      "word_2": "rply",
+      "frequency_2": 7,
+      "levenshtein": 1,
+      "category": "возможная опечатка (пропуск/замена)",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    },
+    {
+      "word_1": "think",
+      "frequency_1": 108,
+      "word_2": "thnk",
+      "frequency_2": 5,
+      "levenshtein": 1,
+      "category": "возможная опечатка (пропуск/замена)",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    },
+    {
+      "word_1": "going",
+      "frequency_1": 139,
+      "word_2": "goin",
+      "frequency_2": 19,
+      "levenshtein": 1,
+      "category": "разговорное сокращение",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    },
+    {
+      "word_1": "your",
+      "frequency_1": 491,
+      "word_2": "youre",
+      "frequency_2": 2,
+      "levenshtein": 1,
+      "category": "возможная опечатка (вставка/пропуск)",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    },
+    {
+      "word_1": "know",
+      "frequency_1": 195,
+      "word_2": "knows",
+      "frequency_2": 6,
+      "levenshtein": 1,
+      "category": "разные словоформы (-s/-es)",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    },
+    {
+      "word_1": "like",
+      "frequency_1": 187,
+      "word_2": "likes",
+      "frequency_2": 3,
+      "levenshtein": 1,
+      "category": "разные словоформы (-s/-es)",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    },
+    {
+      "word_1": "want",
+      "frequency_1": 155,
+      "word_2": "wanted",
+      "frequency_2": 22,
+      "levenshtein": 2,
+      "category": "разные словоформы (-ed)",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    },
+    {
+      "word_1": "text",
+      "frequency_1": 145,
+      "word_2": "texted",
+      "frequency_2": 4,
+      "levenshtein": 2,
+      "category": "разные словоформы (-ed)",
+      "note": "Автоматический кандидат: классификация эвристическая"
+    }
+  ],
+  "model": {
+    "n": 3,
+    "vocab_size_with_specials": 3305,
+    "rare_threshold_min_freq": 2,
+    "ngrams_distinct": {
+      "1": 3304,
+      "2": 32625,
+      "3": 53613
+    },
+    "contexts_distinct": {
+      "1": 1,
+      "2": 3304,
+      "3": 31519
+    },
+    "alpha": 0.1,
+    "lambda2": 0.55,
+    "lambda3": 0.7
+  },
+  "perplexity": {
+    "none": {
+      "perplexity": null,
+      "perplexity_display": "inf",
+      "zero_probability_events": 11485,
+      "prediction_events": 17304,
+      "test_unk_tokens": 1481,
+      "test_unk_share": 0.08558714748035136,
+      "mean_log_likelihood": null,
+      "log_likelihood": null,
+      "smoothing": "none"
+    },
+    "add_alpha": {
+      "perplexity": 1182.1439844792226,
+      "perplexity_display": "1182.1440",
+      "zero_probability_events": 0,
+      "prediction_events": 17304,
+      "test_unk_tokens": 1481,
+      "test_unk_share": 0.08558714748035136,
+      "mean_log_likelihood": -7.075085004827509,
+      "log_likelihood": -122427.27092353521,
+      "smoothing": "add_alpha"
+    },
+    "jm": {
+      "perplexity": 165.1794552990106,
+      "perplexity_display": "165.1795",
+      "zero_probability_events": 0,
+      "prediction_events": 17304,
+      "test_unk_tokens": 1481,
+      "test_unk_share": 0.08558714748035136,
+      "mean_log_likelihood": -5.107032490756421,
+      "log_likelihood": -88372.0902200491,
+      "smoothing": "jm"
+    }
+  },
+  "generated": [
+    {
+      "tokens": [
+        "<s>",
+        "yeah",
+        "sure",
+        "i",
+        "need",
+        "to",
+        "tell",
+        "me",
+        "what",
+        "she",
+        "eat",
+        "and",
+        "did",
+        "the",
+        "day",
+        "off",
+        "ok",
+        "just",
+        "[UNK]",
+        "myself",
+        "il",
+        "[UNK]",
+        "try",
+        "my",
+        "that",
+        "or",
+        "were",
+        "</s>"
+      ],
+      "text": "<s> yeah sure i need to tell me what she eat and did the day off ok just [UNK] myself il [UNK] try my that or were </s>",
+      "terminated_by_eos": true
+    },
+    {
+      "tokens": [
+        "<s>",
+        "yes",
+        "he",
+        "would",
+        "be",
+        "all",
+        "my",
+        "[UNK]",
+        "</s>"
+      ],
+      "text": "<s> yes he would be all my [UNK] </s>",
+      "terminated_by_eos": true
+    },
+    {
+      "tokens": [
+        "<s>",
+        "[UNK]",
+        "i",
+        "love",
+        "you",
+        "both",
+        "too",
+        "short",
+        "leh",
+        "u",
+        "sleep",
+        "early",
+        "too",
+        "nite",
+        "[NUM]",
+        "today",
+        "do",
+        "as",
+        "i",
+        "u",
+        "blue",
+        "blue",
+        "bay",
+        "gud",
+        "mrng",
+        "</s>"
+      ],
+      "text": "<s> [UNK] i love you both too short leh u sleep early too nite [NUM] today do as i u blue blue bay gud mrng </s>",
+      "terminated_by_eos": true
+    },
+    {
+      "tokens": [
+        "<s>",
+        "jamster",
+        "to",
+        "case",
+        "you",
+        "wake",
+        "up",
+        "long",
+        "ago",
+        "</s>"
+      ],
+      "text": "<s> jamster to case you wake up long ago </s>",
+      "terminated_by_eos": true
+    },
+    {
+      "tokens": [
+        "<s>",
+        "i",
+        "liked",
+        "them",
+        "i",
+        "hope",
+        "i",
+        "can",
+        "see",
+        "which",
+        "house",
+        "it",
+        "is",
+        "v",
+        "important",
+        "avatar",
+        "guys",
+        "out",
+        "2",
+        "9",
+        "ae",
+        "who",
+        "they",
+        "life",
+        "begin",
+        "again",
+        "call",
+        "me",
+        "plz",
+        "your",
+        "pussy"
+      ],
+      "text": "<s> i liked them i hope i can see which house it is v important avatar guys out 2 9 ae who they life begin again call me plz your pussy",
+      "terminated_by_eos": false
+    }
+  ],
+  "clean_overlap": {
+    "unique_texts": 18,
+    "test_rows": 19
+  },
+  "parameters": {
+    "dataset": "uci",
+    "text_column": "text",
+    "label_column": "label",
+    "out": "outputs/sms_spam",
+    "seed": 42,
+    "n": 3,
+    "min_freq": 2,
+    "alpha": 0.1,
+    "max_generate": 30,
+    "typo_candidates": 3000
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "documents": 4136,
+  "class_distribution": {
+    "ham": 3614,
+    "spam": 522
+  },
+  "mean_words": 15.6965667311412,
+  "median_words": 12.0,
+  "mean_chars": 79.39434235976789,
+  "median_chars": 61.0,
+  "top30_stopwords": [
+    {
+      "word": "i",
+      "frequency": 1830
+    },
+    {
+      "word": "to",
+      "frequency": 1653
+    },
+    {
+      "word": "you",
+      "frequency": 1653
+    },
+    {
+      "word": "the",
+      "frequency": 1023
+    },
+    {
+      "word": "a",
+      "frequency": 1011
+    },
+    {
+      "word": "and",
+      "frequency": 771
+    },
+    {
+      "word": "in",
+      "frequency": 658
+    },
+    {
+      "word": "is",
+      "frequency": 646
+    },
+    {
+      "word": "me",
+      "frequency": 611
+    },
+    {
+      "word": "my",
+      "frequency": 558
+    },
+    {
+      "word": "for",
+      "frequency": 556
+    },
+    {
+      "word": "it",
+      "frequency": 502
+    },
+    {
+      "word": "your",
+      "frequency": 491
+    },
+    {
+      "word": "of",
+      "frequency": 460
+    },
+    {
+      "word": "have",
+      "frequency": 438
+    },
+    {
+      "word": "that",
+      "frequency": 410
+    },
+    {
+      "word": "call",
+      "frequency": 389
+    },
+    {
+      "word": "on",
+      "frequency": 378
+    },
+    {
+      "word": "are",
+      "frequency": 373
+    },
+    {
+      "word": "now",
+      "frequency": 362
+    },
+    {
+      "word": "so",
+      "frequency": 349
+    },
+    {
+      "word": "but",
+      "frequency": 344
+    },
+    {
+      "word": "not",
+      "frequency": 338
+    },
+    {
+      "word": "at",
+      "frequency": 310
+    },
+    {
+      "word": "can",
+      "frequency": 310
+    },
+    {
+      "word": "or",
+      "frequency": 309
+    },
+    {
+      "word": "get",
+      "frequency": 302
+    },
+    {
+      "word": "do",
+      "frequency": 302
+    },
+    {
+      "word": "will",
+      "frequency": 294
+    },
+    {
+      "word": "be",
+      "frequency": 293
+    }
+  ]
+}

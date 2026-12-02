@@ -1,0 +1,135 @@
+{
+  "raw_vocabulary": 7127,
+  "stem_vocabulary": 5897,
+  "lemma_vocabulary": 6268,
+  "stem_reduction_pct": 17.26,
+  "lemma_reduction_pct": 12.05,
+  "examples": [
+    {
+      "word": "is",
+      "stem": "is",
+      "lemma": "be"
+    },
+    {
+      "word": "going",
+      "stem": "go",
+      "lemma": "go"
+    },
+    {
+      "word": "smoothly",
+      "stem": "smooth",
+      "lemma": "smoothly"
+    },
+    {
+      "word": "really",
+      "stem": "realli",
+      "lemma": "really"
+    },
+    {
+      "word": "hoped",
+      "stem": "hope",
+      "lemma": "hop"
+    },
+    {
+      "word": "bills",
+      "stem": "bill",
+      "lemma": "bill"
+    },
+    {
+      "word": "settle",
+      "stem": "settl",
+      "lemma": "settle"
+    },
+    {
+      "word": "am",
+      "stem": "am",
+      "lemma": "be"
+    },
+    {
+      "word": "is",
+      "stem": "is",
+      "lemma": "be"
+    },
+    {
+      "word": "challenging",
+      "stem": "challeng",
+      "lemma": "challenging"
+    },
+    {
+      "word": "having",
+      "stem": "have",
+      "lemma": "have"
+    },
+    {
+      "word": "already",
+      "stem": "alreadi",
+      "lemma": "already"
+    },
+    {
+      "word": "probs",
+      "stem": "prob",
+      "lemma": "probs"
+    },
+    {
+      "word": "is",
+      "stem": "is",
+      "lemma": "be"
+    },
+    {
+      "word": "obviously",
+      "stem": "obvious",
+      "lemma": "obviously"
+    },
+    {
+      "word": "catching",
+      "stem": "catch",
+      "lemma": "catch"
+    },
+    {
+      "word": "happy",
+      "stem": "happi",
+      "lemma": "happy"
+    },
+    {
+      "word": "as",
+      "stem": "as",
+      "lemma": "a"
+    },
+    {
+      "word": "whatever",
+      "stem": "whatev",
+      "lemma": "whatever"
+    },
+    {
+      "word": "saying",
+      "stem": "say",
+      "lemma": "saying"
+    },
+    {
+      "word": "is",
+      "stem": "is",
+      "lemma": "be"
+    },
+    {
+      "word": "bathe",
+      "stem": "bath",
+      "lemma": "bathe"
+    },
+    {
+      "word": "got",
+      "stem": "got",
+      "lemma": "get"
+    },
+    {
+      "word": "got",
+      "stem": "got",
+      "lemma": "get"
+    },
+    {
+      "word": "tongued",
+      "stem": "tongu",
+      "lemma": "tongue"
+    }
+  ],
+  "method": "SnowballStemmer(english) vs WordNetLemmatizer + nltk.pos_tag"
+}
