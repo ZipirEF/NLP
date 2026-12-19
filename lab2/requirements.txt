@@ -1,0 +1,6 @@
+spacy==3.8.21
+matplotlib==3.10.9
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl

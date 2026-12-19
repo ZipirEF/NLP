@@ -1,0 +1,134 @@
+{
+  "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "raw_documents": 5574,
+  "documents": {
+    "ham": 4518,
+    "spam": 653
+  },
+  "removed_exact_duplicates": 403,
+  "spacy": "3.8.21",
+  "models": {
+    "en": "core_web_sm 3.8.0",
+    "ru": "core_news_sm 3.8.0"
+  },
+  "sentences": {
+    "ham": 8897,
+    "spam": 1995
+  },
+  "pos_tokens": {
+    "ham": 65959,
+    "spam": 16114
+  },
+  "pair_occurrences": {
+    "ham": 8238,
+    "spam": 969
+  },
+  "distinct_pairs": 3476,
+  "reviewed_pos_errors": 8,
+  "dependencies": [
+    {
+      "id": 1,
+      "sms_line": 5274,
+      "class": "ham",
+      "sentence": 1,
+      "length": 11,
+      "text": "So u wan 2 come for our dinner tonight a not?"
+    },
+    {
+      "id": 2,
+      "sms_line": 3478,
+      "class": "ham",
+      "sentence": 1,
+      "length": 11,
+      "text": "I can probably come by, everybody's done around  &lt;#&gt;  right?"
+    },
+    {
+      "id": 3,
+      "sms_line": 3131,
+      "class": "ham",
+      "sentence": 1,
+      "length": 11,
+      "text": "Haha better late than ever, any way I could swing by?"
+    },
+    {
+      "id": 4,
+      "sms_line": 315,
+      "class": "ham",
+      "sentence": 2,
+      "length": 11,
+      "text": "UR unique&I hope I know u 4 the rest of mylife."
+    },
+    {
+      "id": 5,
+      "sms_line": 4095,
+      "class": "ham",
+      "sentence": 5,
+      "length": 11,
+      "text": "Real value of people wil be realized only in their absence...."
+    },
+    {
+      "id": 6,
+      "sms_line": 1930,
+      "class": "spam",
+      "sentence": 2,
+      "length": 11,
+      "text": "U have 2 enter all ur mobile & personal details @ the prompts."
+    },
+    {
+      "id": 7,
+      "sms_line": 2090,
+      "class": "spam",
+      "sentence": 2,
+      "length": 11,
+      "text": "Get the official poly ringtone or colour flag on yer mobile!"
+    },
+    {
+      "id": 8,
+      "sms_line": 4378,
+      "class": "spam",
+      "sentence": 1,
+      "length": 11,
+      "text": "If you don't, your prize will go to another customer."
+    },
+    {
+      "id": 9,
+      "sms_line": 857,
+      "class": "spam",
+      "sentence": 3,
+      "length": 11,
+      "text": "Just text VIP to 83110 and see who you could meet."
+    },
+    {
+      "id": 10,
+      "sms_line": 1070,
+      "class": "spam",
+      "sentence": 1,
+      "length": 11,
+      "text": "Someone U know has asked our dating service 2 contact you!"
+    }
+  ],
+  "coreference": {
+    "en": {
+      "found": 1149,
+      "replaced": 683,
+      "audit": {
+        "occurrences": 22,
+        "nominal_gold": 19,
+        "replaced": 18,
+        "correct": 18,
+        "baseline_correct": 14
+      }
+    },
+    "ru": {
+      "found": 15,
+      "replaced": 12,
+      "audit": {
+        "occurrences": 15,
+        "nominal_gold": 10,
+        "replaced": 12,
+        "correct": 9,
+        "baseline_correct": 8
+      }
+    }
+  }
+}
