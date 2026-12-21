@@ -1,0 +1,16 @@
+﻿query,rank,id,score,label,text
+free prize cash claim,1,577,13.09688612192577,spam,"You have won ?1,000 cash or a ?2,000 prize! To claim, call09050000327"
+free prize cash claim,2,1875,12.594230070433877,spam,You have WON a guaranteed £1000 cash or a £2000 prize.To claim yr prize call our customer service representative on
+free prize cash claim,3,4048,11.913340227050009,spam,Win a £1000 cash prize or a prize worth £5000
+free prize cash claim,4,720,11.578439915842589,spam,You have WON a guaranteed £1000 cash or a £2000 prize. To claim yr prize call our customer service representative on 08714712394 between 10am-7pm
+free prize cash claim,5,2221,11.13058176065519,spam,You have WON a guaranteed £1000 cash or a £2000 prize. To claim yr prize call our customer service representative on 08714712379 between 10am-7pm Cost 10p
+meet dinner tonight,1,1396,12.81394716685792,ham,R we still meeting 4 dinner tonight?
+meet dinner tonight,2,5274,11.129971444282635,ham,So u wan 2 come for our dinner tonight a not?
+meet dinner tonight,3,5018,11.124813187019832,ham,Hey gals...U all wanna meet 4 dinner at nìte? 
+meet dinner tonight,4,5064,8.813481623833585,ham,Havent stuck at orchard in my dad's car. Going 4 dinner now. U leh? So r they free tonight?
+meet dinner tonight,5,5198,8.306415446175262,ham,Darren was saying dat if u meeting da ge den we dun meet 4 dinner. Cos later u leave xy will feel awkward. Den u meet him 4 lunch lor.
+call customer service,1,599,12.450259160434914,spam,You have an important customer service announcement. Call FREEPHONE 0800 542 0825 now!
+call customer service,2,3914,12.450259160434914,spam,You have an important customer service announcement. Call FREEPHONE 0800 542 0825 now!
+call customer service,3,785,11.727192334730388,spam,You have an important customer service announcement from PREMIER. Call FREEPHONE 0800 542 0578 now!
+call customer service,4,753,11.32651695890304,spam,You have an important customer service announcement from PREMIER.
+call customer service,5,160,10.506797394732319,spam,Customer service annoncement. You have a New Years delivery waiting for you. Please call 07046744435 now to arrange delivery

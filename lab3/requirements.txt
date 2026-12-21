@@ -1,0 +1,6 @@
+gensim==4.4.0
+matplotlib==3.11.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+threadpoolctl==3.8.0

@@ -1,0 +1,131 @@
+{
+  "dataset_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "seed": 42,
+  "documents": 5574,
+  "class_counts": {
+    "ham": 4827,
+    "spam": 747
+  },
+  "exact_unique": 5171,
+  "classification_documents": 5130,
+  "classification": {
+    "features": {
+      "bow_train": [
+        4104,
+        7865
+      ],
+      "bow_test": [
+        1026,
+        7865
+      ],
+      "tfidf_train": [
+        4104,
+        7865
+      ],
+      "tfidf_test": [
+        1026,
+        7865
+      ],
+      "test_oov_terms": 1031
+    },
+    "scores": {
+      "MultinomialNB": {
+        "macro_precision": 0.9401060839301252,
+        "macro_recall": 0.9638888888888888,
+        "macro_f1": 0.9515539148351648,
+        "accuracy": 0.9785575048732943,
+        "confusion_matrix": [
+          [
+            885,
+            15
+          ],
+          [
+            7,
+            119
+          ]
+        ]
+      },
+      "LinearSVC": {
+        "macro_precision": 0.9784986986895576,
+        "macro_recall": 0.9620634920634921,
+        "macro_f1": 0.9700831024930747,
+        "accuracy": 0.9873294346978557,
+        "confusion_matrix": [
+          [
+            896,
+            4
+          ],
+          [
+            9,
+            117
+          ]
+        ]
+      }
+    },
+    "train_counts": {
+      "ham": 3601,
+      "spam": 503
+    },
+    "test_counts": {
+      "spam": 126,
+      "ham": 900
+    },
+    "class_weights": {
+      "ham": 0.5698417106359345,
+      "spam": 4.079522862823062
+    },
+    "majority_accuracy": 0.8771929824561403
+  },
+  "search": {
+    "documents": 5574,
+    "vocabulary": 8896,
+    "average_length": 15.90330104054539,
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "lda": {
+    "documents": 5574,
+    "nonempty_documents": 5379,
+    "vocabulary": 1405,
+    "best_k": 2,
+    "best_c_v": 0.5043029487903583,
+    "coherence": [
+      {
+        "k": 2,
+        "c_v": 0.5043029487903583
+      },
+      {
+        "k": 3,
+        "c_v": 0.45838523368880013
+      },
+      {
+        "k": 4,
+        "c_v": 0.41830679553561073
+      },
+      {
+        "k": 5,
+        "c_v": 0.36732579319944947
+      },
+      {
+        "k": 6,
+        "c_v": 0.47042018778787925
+      },
+      {
+        "k": 7,
+        "c_v": 0.46528235358713604
+      },
+      {
+        "k": 8,
+        "c_v": 0.40937519292162694
+      },
+      {
+        "k": 9,
+        "c_v": 0.43513305784508266
+      },
+      {
+        "k": 10,
+        "c_v": 0.42608762950502754
+      }
+    ]
+  }
+}
